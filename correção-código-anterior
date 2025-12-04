@@ -1,0 +1,11 @@
+alert("Bem vindo ao site"); 
+
+let nomeDoUsuario = prompt("Qual é o seu nome?");
+let senhaDoUsuario = prompt("Qual é a sua senha?");
+
+//Se o nome do usuário for Bruno  senha do usuário for br1234
+if(nomeDoUsuario === 'Bruno' && senhaDoUsuario === 'br1234'){
+     alert('Login realizado com sucesso!'); 
+} else {
+     alert('Nome ou senha incorretos');
+}
